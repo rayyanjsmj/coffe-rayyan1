@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="coffee.css">
+
+    <h1>Rayyan's Coffee Shop</h1>
+    <h2>Welcome to Rayyan's Coffee Shop</h2>
+    <h3>The menu</h3>
+    <audio id="icelatte" src="sounds/Ice latte.mp3"></audio>
+    <audio id="spanishlatte" src="sounds/spanishlatte.mp3"></audio>
+    <audio id="v60" src="sounds/v60.mp3"></audio>
+    <audio id="coldbrew" src="sounds/Cold brew.mp3"></audio>
+    <audio id="naturalvanillaicelatte" src="sounds/naturalvanillaicelatte.mp3"></audio>
+    <audio id="hotchocolate" src="sounds/Hotchocolate.mp3"></audio>
+    <audio id="macchiato" src="sounds/mackiato.mp3"></audio>
+    <audio id="naturalcaramelicelatte" src="sounds/naturalcaramelicelatte.mp3"></audio>
+    <audio id="brazilian" src="sounds/Brazilian whole bean.mp3"></audio>
+    <script>
+document.getElementById("add-to-cart-ice-latte").addEventListener("click", function () {
+    const blend = document.getElementById("coffeeBlend-ice-latte").value;
+
+    if (blend === "") {
+        alert("Please choose a coffee blend first");
+        return;
+    }
+
+    document.getElementById("icelatte").play();
+    alert("Ice Latte added with " + blend + " blend ☕");
+});
+</script>
+
+    <ul>
+        <li>ice latte</li>
+        <button id="add-to-cart (ice latte)">Add to cart </button>
+        <button id="add-to-cart-ice-brazilian">Add to cart Brazilian</button>
+        <script>
+
+            document.getElementById("add-to-cart (ice latte)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (ice latte)").addEventListener) {
+                    document.querySelector("#icelatte").play();
+                }
+               
+            });
+            
+         
+        </script>
+
+
+<script>
+            document.getElementById("add-to-cart-ice-brazilian").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart-ice-brazilian").addEventListener) {
+                    document.querySelector("#brazilian").play();
+                }
+               
+            });
+</script>
+
+
+
+
+
+
+
+        <script>
+document.getElementById("add-to-cart-ice-latte").addEventListener("click", function () {
+    const blend = document.getElementById("coffeeBlend-ice-latte").value;
+
+    if (blend === "") {
+        alert("Please choose a coffee blend first");
+        return;
+    }
+
+    document.getElementById("icelatte").play();
+    alert("Ice Latte added with " + blend + " blend ☕");
+});
+</script>
+
+
+
+
+
+
+
+        <li>spanish latte</li>
+          <button id="add-to-cart (spanish latte)">Add to cart </button>
+          <script>
+
+            document.getElementById("add-to-cart (spanish latte)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (spanish latte)").addEventListener) {
+                    document.querySelector("#spanishlatte").play();
+                }
+
+
+            });
+        </script>
+
+
+
+
+
+        <li>natural vanilla ice latte</li>
+          <button id="add-to-cart (natural vanilla ice latte)">Add to cart </button>
+          <script>
+
+            document.getElementById("add-to-cart (natural vanilla ice latte)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (natural vanilla ice latte)").addEventListener) {
+                    document.querySelector("#naturalvanillaicelatte").play();
+                }
+
+
+            });
+        </script>
+        
+
+
+
+
+
+
+        <li>natural caramel ice latte</li>
+          <button id="add-to-cart (natural caramel ice latte)">Add to cart </button>
+          <script>
+
+            document.getElementById("add-to-cart (natural caramel ice latte)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (natural caramel ice latte)").addEventListener) {
+                    document.querySelector("#naturalcaramelicelatte").play();
+                }
+
+
+            });
+        </script>
+        
+
+
+
+
+        <li>v60</li>
+        <button id="add-to-cart (v60)">Add to cart </button>
+          <script>
+
+            document.getElementById("add-to-cart (v60)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (v60)").addEventListener) {
+                    document.querySelector("#v60").play();
+                }
+
+
+            });
+        </script>
+
+
+
+
+
+        <li>cold brew</li>
+          <button id="add-to-cart (cold brew)">Add to cart </button>
+          <script>
+
+            document.getElementById("add-to-cart (cold brew)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (cold brew)").addEventListener) {
+                    document.querySelector("#coldbrew").play();
+                }
+
+
+            });
+        </script>
+
+
+<li>hot chocolate</li>
+          <button id="add-to-cart (hot chocolate)">Add to cart </button>
+          <script>
+
+            document.getElementById("add-to-cart (hot chocolate)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (hot chocolate)").addEventListener) {
+                    document.querySelector("#hotchocolate").play();
+                }
+
+
+            });
+        </script>
+
+
+
+
+
+        <li>macchiato</li>
+          <button id="add-to-cart (macchiato)">Add to cart </button>
+          <script>
+
+            document.getElementById("add-to-cart (macchiato)").addEventListener("click", function () {
+
+                if (document.getElementById("add-to-cart (macchiato)").addEventListener) {
+                    document.querySelector("#macchiato").play();
+                }
+
+
+            });
+        </script>
+
+
+
+
+
+        
+    </ul>
+</head>
+
+<body>
+
+</body>
+
+</html>
+
